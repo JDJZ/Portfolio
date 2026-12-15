@@ -60,6 +60,7 @@ html {
   margin: 0.5rem;
   border-bottom: 2px solid black;
   padding-bottom: 5px;
+  padding-right: 0px;
 }
 
 .footer {
@@ -112,6 +113,13 @@ html {
   align-content: center;
 }
 
+@media screen and (max-width: 720px) {
+  .name {
+    white-space: nowrap;
+    font-size: clamp(0.75rem, 5cqi, 2rem);
+  }
+}
+
 .about {
   background: #a52a2a;
   border: 1px solid #a52a2a;
@@ -120,7 +128,10 @@ html {
   box-sizing: border-box;
   color: #ffffff;
   cursor: pointer;
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: fit-content;
   font-family: nunito, roboto, proxima-nova, "proxima nova", sans-serif;
   font-size: 16px;
   font-weight: 800;
@@ -136,6 +147,7 @@ html {
   -webkit-user-select: none;
   touch-action: manipulation;
   vertical-align: middle;
+
 }
 
 .about:hover,
@@ -153,7 +165,10 @@ html {
   box-sizing: border-box;
   color: #ffffff;
   cursor: pointer;
-  display: inline-block;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-height: fit-content;
   font-family: nunito, roboto, proxima-nova, "proxima nova", sans-serif;
   font-size: 16px;
   font-weight: 800;
