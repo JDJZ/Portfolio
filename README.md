@@ -2,7 +2,7 @@
 
 I really only work on this when I get bored and have time, but I am seeing how I can learn to program in Nuxt. 
 
-##[Live Website](https://testing.zachary-richter.com/)
+## [Live Website](https://testing.zachary-richter.com/)
 
 ## Setup
 
