@@ -64,14 +64,17 @@
 }
 
 .big-img {
-  object-fit: cover;
-  width: 300px;
-  height: 300px;
+  /* object-fit: cover; */
+  /* width: 300px;
+  height: 300px; */
+  max-width: 100%;
+  max-height: 100%;
 }
 
 .bigger-img {
-  object-fit: cover;
-  max-width: 500px;
+  /* object-fit: cover; */
+  max-width: 100%;
+
 }
 
 .img-desc {
@@ -80,7 +83,8 @@
   justify-content: center;
   flex-wrap: wrap;
   flex-direction: row;
-  gap: 1rem;
+  /* gap: 1rem; */
+  max-width: 100vw;
 }
 
 .row2 {
@@ -92,5 +96,6 @@
   display: flex;
   gap: 1rem;
   flex-wrap: wrap;
+  max-width: 100vw;
 }
 </style>

@@ -113,12 +113,7 @@ html {
   align-content: center;
 }
 
-@media screen and (max-width: 720px) {
-  .name {
-    white-space: nowrap;
-    font-size: clamp(0.75rem, 5cqi, 2rem);
-  }
-}
+
 
 .about {
   background: #a52a2a;
@@ -196,5 +191,15 @@ html {
 
 .filler {
   flex-grow: 1;
+  max-width: 100%;
+}
+
+@media screen and (max-width: 720px) {
+
+  .name {
+    /* white-space: nowrap; */
+    font-size: clamp(0.75rem, 5cqi, 2rem);
+
+  }
 }
 </style>
