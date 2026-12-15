@@ -23,9 +23,13 @@
         my seat time behind production switchers.
       </div>
       <div class="row2">
-        <img class="bigger-img" src="@/assets/ClayCup-2.jpg" />
-        <p>ClayCup Live Stream</p>
-        <img class="bigger-img" src="@/assets/ClayCup-3.jpg" />
+        <div class="row2-img">
+          <img class="bigger-img" src="@/assets/ClayCup-2.jpg" />
+          <img class="bigger-img" src="@/assets/ClayCup-3.jpg" />
+        </div>
+        <div class="row2-desc">
+          <p class="row2-img-desc">ClayCup Live Stream</p>
+        </div>
       </div>
     </div>
   </div>
@@ -84,18 +88,46 @@
   flex-wrap: wrap;
   flex-direction: row;
   max-width: 100vw;
-  /* gap: 0px; */
+  gap: 10px; 
 }
 
 .row2 {
   width: stretch;
-  display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: baseline;
   justify-content: center;
   display: flex;
-  gap: 1rem;
+  gap: 15px;
   flex-wrap: wrap;
-  max-width: 100vw;
+  max-width: 815px;
+}
+
+.row2-img-desc{
+  text-align: center;
+}
+
+.row2-img{
+display: contents;
+
+}
+
+
+@media screen and (min-width: 720px) {
+
+  .big-img {
+    /* white-space: nowrap; */
+    max-width: 300px;
+
+  }
+}
+
+@media screen and (min-width: 720px) {
+
+  .bigger-img
+  {
+  /* white-space: nowrap; */
+  max-width: 400px;
+
+}
 }
 </style>
