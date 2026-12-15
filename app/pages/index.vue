@@ -84,6 +84,7 @@
   flex-wrap: wrap;
   flex-direction: row;
   max-width: 100vw;
+  /* gap: 0px; */
 }
 
 .row2 {
