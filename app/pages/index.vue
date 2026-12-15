@@ -107,8 +107,11 @@
 }
 
 .row2-img{
-display: contents;
-
+display: flex;
+gap: 15px;
+flex-wrap: wrap;
+align-items: center;
+justify-content: center;
 }
 
 
