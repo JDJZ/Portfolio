@@ -83,7 +83,6 @@
   justify-content: center;
   flex-wrap: wrap;
   flex-direction: row;
-  /* gap: 1rem; */
   max-width: 100vw;
 }
 
