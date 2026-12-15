@@ -1,6 +1,8 @@
-# Nuxt Minimal Starter
+# Zack's personal portfolio website
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+I really only work on this when I get bored and have time, but I am seeing how I can learn to program in Nuxt. 
+
+##[Live Website](https://testing.zachary-richter.com/)
 
 ## Setup
 
